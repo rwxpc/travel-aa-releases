@@ -1,0 +1,30 @@
+{
+  "_说明": "AA记账本 最新版本元数据。本文件位于公开「发布仓」，App 更新检测以 GitHub Releases 的 releases/latest 为准，本文件供人工/脚本读取与镜像同步。",
+  "app": "AA记账本",
+  "package": "cn.rwxpc.travelaa",
+  "developer": "任我行电脑工作室",
+  "wechat": "rwxpc8",
+  "sourceRepo": "https://github.com/rwxpc/travel-aa",
+  "sourceRepoVisibility": "private",
+  "releaseRepo": "https://github.com/rwxpc/travel-aa-releases",
+  "updateApi": "https://api.github.com/repos/rwxpc/travel-aa-releases/releases/latest",
+  "latest": {
+    "version": "1.4.0",
+    "versionCode": 10400,
+    "tag": "v1.4.0",
+    "releasedAt": "2026-12-16",
+    "minAndroid": "7.0",
+    "changelog": [
+      "分发架构调整：更新检测与 APK 下载统一迁移到公开「发布仓」，源码仓转为私有",
+      "修复源码仓私有化后匿名无法检查更新的问题"
+    ],
+    "apk": {
+      "name": "AAjizhangben-v1.4.0.apk",
+      "path": "apk/AAjizhangben-v1.4.0.apk",
+      "size": 5469003,
+      "sha256": "0E4440640E2E7382E21BA8E4791E4AE5579A6011426F9FEA5F6491C042F54F3E"
+    },
+    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.4.0",
+    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.4.0/AAjizhangben-v1.4.0.apk"
+  }
+}
