@@ -9,22 +9,26 @@
   "releaseRepo": "https://github.com/rwxpc/travel-aa-releases",
   "updateApi": "https://api.github.com/repos/rwxpc/travel-aa-releases/releases/latest",
   "latest": {
-    "version": "1.4.0",
-    "versionCode": 10400,
-    "tag": "v1.4.0",
-    "releasedAt": "2026-12-16",
+    "version": "1.5.0",
+    "versionCode": 10500,
+    "tag": "v1.5.0",
+    "releasedAt": "2026-12-18",
     "minAndroid": "7.0",
     "changelog": [
-      "分发架构调整：更新检测与 APK 下载统一迁移到公开「发布仓」，源码仓转为私有",
-      "修复源码仓私有化后匿名无法检查更新的问题"
+      "界面全面改版：App Craft Pro V3.0 空间液态光学（四极柔光场 + 液态玻璃卡片 + 同心圆角 + 焦散底影）",
+      "新增日光 / 暗夜 Mica 双模式，一键切换",
+      "8 大类别与 16 个头像改为线性 SVG 矢量图标（0 Emoji），内置思源黑体 Noto Sans SC 子集",
+      "水滴表面张力滑块（体积守恒形变 + 毛细液桥拉丝）、0.20s 零重影原位缩放、跨区飞行液珠、翡翠星花完成礼、1 秒棱镜聚光开屏",
+      "分类统计改用会晃动の玻璃液面水杯；数字统一 tabular-nums 防跳动",
+      "修复按份数面板滑块定位与记一笔表单透明问题"
     ],
     "apk": {
-      "name": "AAjizhangben-v1.4.0.apk",
-      "path": "apk/AAjizhangben-v1.4.0.apk",
-      "size": 5469003,
-      "sha256": "0E4440640E2E7382E21BA8E4791E4AE5579A6011426F9FEA5F6491C042F54F3E"
+      "name": "AAjizhangben-v1.5.0.apk",
+      "path": "apk/AAjizhangben-v1.5.0.apk",
+      "size": 5554556,
+      "sha256": "B7ABCDD4A7F4375630CAD613D0BCC839975FA51B96A46835724B1A56D72E2F04"
     },
-    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.4.0",
-    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.4.0/AAjizhangben-v1.4.0.apk"
+    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.5.0",
+    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.5.0/AAjizhangben-v1.5.0.apk"
   }
 }
