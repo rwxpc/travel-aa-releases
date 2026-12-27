@@ -9,24 +9,24 @@
   "releaseRepo": "https://github.com/rwxpc/travel-aa-releases",
   "updateApi": "https://api.github.com/repos/rwxpc/travel-aa-releases/releases/latest",
   "latest": {
-    "version": "1.6.1",
-    "versionCode": 10601,
-    "tag": "v1.6.1",
+    "version": "1.6.2",
+    "versionCode": 10602,
+    "tag": "v1.6.2",
     "releasedAt": "2026-12-27",
     "minAndroid": "7.0",
     "changelog": [
-      "修复覆盖安装后界面仍显示旧版本号的问题：停用 cache-first Service Worker，启动时自动清理历史离线缓存，以后升级不再被旧脚本缓存干扰",
-      "「钱花在哪了」为 SVG 饼形统计图，各分类颜色配同色图例（色块、图标、分类名、占比、金额）",
-      "点击饼图扇区或图例可双向高亮对应分类，再点取消；单分类时整圆显示 100%",
-      "饼图适配日光 / 暗夜 Mica 双模式，保留液态光学顶左柔光与亮棱质感"
+      "明细页各日期默认折叠，点击对应日期头才展开当日消费记录，展开后原有编辑/删除操作完全保留",
+      "「钱花在哪了」点击图例或饼图扇区可展开该类别的全部消费记录（仅查看、不提供编辑），再次点击收起",
+      "修复中文输入法组词时候选无法即时上屏的问题：组词期间不改写输入框、不在输入法候选确认前误提交、展开动画结束清除 transform 并同步建立输入法连接",
+      "延续 v1.6.1 离线缓存清理机制与 v1.6.0 饼形统计图及同色图例"
     ],
     "apk": {
-      "name": "AAjizhangben-v1.6.1.apk",
-      "path": "apk/AAjizhangben-v1.6.1.apk",
-      "size": 5554892,
-      "sha256": "E50589E5618A965C1C0627203957FD5BEE4F67EDA44D463CBF9E1AA5105520F3"
+      "name": "AAjizhangben-v1.6.2.apk",
+      "path": "apk/AAjizhangben-v1.6.2.apk",
+      "size": 5668131,
+      "sha256": "3EFB1CD0F6728FEE85984D56454616EF6D6DF82953B859D73C00409CDA7B4197"
     },
-    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.6.1",
-    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.6.1/AAjizhangben-v1.6.1.apk"
+    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.6.2",
+    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.6.2/AAjizhangben-v1.6.2.apk"
   }
 }
