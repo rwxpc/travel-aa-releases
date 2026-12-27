@@ -9,24 +9,24 @@
   "releaseRepo": "https://github.com/rwxpc/travel-aa-releases",
   "updateApi": "https://api.github.com/repos/rwxpc/travel-aa-releases/releases/latest",
   "latest": {
-    "version": "1.6.0",
-    "versionCode": 10600,
-    "tag": "v1.6.0",
+    "version": "1.6.1",
+    "versionCode": 10601,
+    "tag": "v1.6.1",
     "releasedAt": "2026-12-27",
     "minAndroid": "7.0",
     "changelog": [
-      "「钱花在哪了」由玻璃液面水杯改为 SVG 饼形统计图，各分类颜色配同色图例（色块、图标、分类名、占比、金额）",
+      "修复覆盖安装后界面仍显示旧版本号的问题：停用 cache-first Service Worker，启动时自动清理历史离线缓存，以后升级不再被旧脚本缓存干扰",
+      "「钱花在哪了」为 SVG 饼形统计图，各分类颜色配同色图例（色块、图标、分类名、占比、金额）",
       "点击饼图扇区或图例可双向高亮对应分类，再点取消；单分类时整圆显示 100%",
-      "饼图适配日光 / 暗夜 Mica 双模式，保留液态光学顶左柔光与亮棱质感",
-      "延续 App Craft Pro V3.0 空间液态光学界面、线性 SVG 图标与思源黑体子集"
+      "饼图适配日光 / 暗夜 Mica 双模式，保留液态光学顶左柔光与亮棱质感"
     ],
     "apk": {
-      "name": "AAjizhangben-v1.6.0.apk",
-      "path": "apk/AAjizhangben-v1.6.0.apk",
-      "size": 5554806,
-      "sha256": "AA273275489444386F9462A7327D6B58E0EED7146DD0B277EBD04D7E1FB2188C"
+      "name": "AAjizhangben-v1.6.1.apk",
+      "path": "apk/AAjizhangben-v1.6.1.apk",
+      "size": 5554892,
+      "sha256": "E50589E5618A965C1C0627203957FD5BEE4F67EDA44D463CBF9E1AA5105520F3"
     },
-    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.6.0",
-    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.6.0/AAjizhangben-v1.6.0.apk"
+    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.6.1",
+    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.6.1/AAjizhangben-v1.6.1.apk"
   }
 }
