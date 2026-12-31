@@ -9,24 +9,23 @@
   "releaseRepo": "https://github.com/rwxpc/travel-aa-releases",
   "updateApi": "https://api.github.com/repos/rwxpc/travel-aa-releases/releases/latest",
   "latest": {
-    "version": "1.6.3",
-    "versionCode": 10603,
-    "tag": "v1.6.3",
+    "version": "1.6.4",
+    "versionCode": 10604,
+    "tag": "v1.6.4",
     "releasedAt": "2026-12-31",
     "minAndroid": "7.0",
     "changelog": [
-      "重新设计 16 套成员头像配色：日光模式粉彩底配深色图标、暗夜模式深色底配高亮同色系图标，双模式图标与底色对比度均达 4.5:1 以上",
-      "移除暗夜模式对头像的全局 brightness 压暗滤镜，解决头像发灰看不清的问题；选中态改用翡翠绿描边",
-      "头像选择网格改为自适应列宽，窄屏下 8 个头像一行完整显示不裁切",
-      "延续 v1.6.2 日期折叠、分类只读记录与中文输入法上屏修复，以及 v1.6.0 饼形统计图与同色图例"
+      "重新设计 8 个消费分类图标：日光模式粉彩底配深色线稿，暗夜模式深色底配高亮同色系线稿，对比度均达 4.5:1 以上",
+      "移除暗夜模式对分类方块的全局亮度压暗滤镜，解决明细页类别图标发灰、看不清的问题；饼图图例与记一笔分类选择同步适配",
+      "延续 v1.6.3 成员头像双模式配色、v1.6.2 日期折叠与分类只读记录、v1.6.0 饼形统计图与同色图例"
     ],
     "apk": {
-      "name": "AAjizhangben-v1.6.3.apk",
-      "path": "apk/AAjizhangben-v1.6.3.apk",
-      "size": 5668820,
-      "sha256": "894FD874B3A70CA69EA89813EB51B06F9D77A4A3CC930E3F4E40F27724B67712"
+      "name": "AAjizhangben-v1.6.4.apk",
+      "path": "apk/AAjizhangben-v1.6.4.apk",
+      "size": 5669149,
+      "sha256": "55F7EF9FED75D28792F5532B34844BAB85B320FF2CDB8EEF7F23A106B7DD13F2"
     },
-    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.6.3",
-    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.6.3/AAjizhangben-v1.6.3.apk"
+    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.6.4",
+    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.6.4/AAjizhangben-v1.6.4.apk"
   }
 }
