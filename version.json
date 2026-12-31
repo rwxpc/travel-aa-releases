@@ -9,24 +9,24 @@
   "releaseRepo": "https://github.com/rwxpc/travel-aa-releases",
   "updateApi": "https://api.github.com/repos/rwxpc/travel-aa-releases/releases/latest",
   "latest": {
-    "version": "1.6.2",
-    "versionCode": 10602,
-    "tag": "v1.6.2",
-    "releasedAt": "2026-12-27",
+    "version": "1.6.3",
+    "versionCode": 10603,
+    "tag": "v1.6.3",
+    "releasedAt": "2026-12-31",
     "minAndroid": "7.0",
     "changelog": [
-      "明细页各日期默认折叠，点击对应日期头才展开当日消费记录，展开后原有编辑/删除操作完全保留",
-      "「钱花在哪了」点击图例或饼图扇区可展开该类别的全部消费记录（仅查看、不提供编辑），再次点击收起",
-      "修复中文输入法组词时候选无法即时上屏的问题：组词期间不改写输入框、不在输入法候选确认前误提交、展开动画结束清除 transform 并同步建立输入法连接",
-      "延续 v1.6.1 离线缓存清理机制与 v1.6.0 饼形统计图及同色图例"
+      "重新设计 16 套成员头像配色：日光模式粉彩底配深色图标、暗夜模式深色底配高亮同色系图标，双模式图标与底色对比度均达 4.5:1 以上",
+      "移除暗夜模式对头像的全局 brightness 压暗滤镜，解决头像发灰看不清的问题；选中态改用翡翠绿描边",
+      "头像选择网格改为自适应列宽，窄屏下 8 个头像一行完整显示不裁切",
+      "延续 v1.6.2 日期折叠、分类只读记录与中文输入法上屏修复，以及 v1.6.0 饼形统计图与同色图例"
     ],
     "apk": {
-      "name": "AAjizhangben-v1.6.2.apk",
-      "path": "apk/AAjizhangben-v1.6.2.apk",
-      "size": 5668131,
-      "sha256": "3EFB1CD0F6728FEE85984D56454616EF6D6DF82953B859D73C00409CDA7B4197"
+      "name": "AAjizhangben-v1.6.3.apk",
+      "path": "apk/AAjizhangben-v1.6.3.apk",
+      "size": 5668820,
+      "sha256": "894FD874B3A70CA69EA89813EB51B06F9D77A4A3CC930E3F4E40F27724B67712"
     },
-    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.6.2",
-    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.6.2/AAjizhangben-v1.6.2.apk"
+    "releasePage": "https://github.com/rwxpc/travel-aa-releases/releases/tag/v1.6.3",
+    "downloadUrl": "https://github.com/rwxpc/travel-aa-releases/releases/download/v1.6.3/AAjizhangben-v1.6.3.apk"
   }
 }
